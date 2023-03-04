@@ -1,0 +1,1 @@
+[[https://github.com/dkajzogaj/IBM-Websphere/blob/25ddbc79dd094c7949de48f16db94ca2d50d72ce/IBMWebsphere.docx]]
